@@ -8,6 +8,7 @@ const CONTACT_EMAIL = 'showmeyouripfastfast@gmail.com';
 const WHATSAPP_NUMBER = '919643388118';          // digits only, with country code
 const WHATSAPP_DISPLAY = '+91 96433 88118';
 const LINKEDIN_URL = 'https://www.linkedin.com/in/lokesh-chand-verma';
+const GITHUB_URL = 'https://github.com/I-M-Lucky/I-M-Lucky';
 
 const certificates = [
   { img: 'certificates/internship-certificate.png',
@@ -74,6 +75,9 @@ const iconSvg = (name, fallback) => ICONS[name]
   : `<div class="mono">${esc(fallback)}</div>`;
 
 const projects = [
+  { title: 'Kitsune Talent', img: 'project-images/kitsune.jpg', tag: 'SEO-BASED WEB APP · CAREERS PLATFORM',
+    url: 'https://kitsune-talent.vercel.app/',
+    text: 'A careers and hiring platform where job seekers browse open roles and HR teams publish jobs and hiring stories – with an AI job-description generator, PDF export and a search-ready site.' },
   { title: 'Angel Web Creations', img: 'project-images/angel-web-creations.jpg', tag: 'SEO-BASED WEBSITE · FULL STACK',
     url: 'https://angel-web-creations.vercel.app/',
     text: 'A studio website for SEO websites, full stack web apps, browser extensions and smooth 3D experiences – built to be found first, with clean semantic code, structured data and fast Core Web Vitals.' },
@@ -203,7 +207,8 @@ $('projectList').innerHTML = projects.map((p) =>
 $('contactLinks').innerHTML =
   `Email : <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a><br>` +
   `WhatsApp : <a href="https://wa.me/${WHATSAPP_NUMBER}" target="_blank" rel="noopener">${WHATSAPP_DISPLAY}</a><br>` +
-  `LinkedIn : <a href="${LINKEDIN_URL}" target="_blank" rel="noopener">linkedin.com/in/lokesh-chand-verma</a>`;
+  `LinkedIn : <a href="${LINKEDIN_URL}" target="_blank" rel="noopener">linkedin.com/in/lokesh-chand-verma</a><br>` +
+  `GitHub : <a href="${GITHUB_URL}" target="_blank" rel="noopener noreferrer">github.com/I-M-Lucky</a>`;
 
 $('sendBtn').addEventListener('click', (e) => {
   e.preventDefault();
