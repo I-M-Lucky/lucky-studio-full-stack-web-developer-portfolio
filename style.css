@@ -34,7 +34,7 @@ body.skip-intro .intro{display:none}
 .circular-logo{position:relative;top:-10px;animation:spin 5s .3s infinite linear}
 @keyframes spin{to{rotate:360deg}}
 .middle-region{padding:0 0 0 130px;width:-webkit-fill-available;width:stretch;position:relative;z-index:2}
-.right-region{filter:grayscale(1);position:relative;z-index:2}
+.right-region{position:relative;z-index:2}
 .right-region img{position:relative;z-index:1;bottom:-4px;right:0;filter:drop-shadow(2px 4px 6px #000)}
 .line-pattern{position:fixed;bottom:0;right:0;width:80vw}
 .name{font-size:46px}
@@ -262,3 +262,23 @@ html::-webkit-scrollbar,body::-webkit-scrollbar,.modal::-webkit-scrollbar,.modal
 .skill-card .upper svg{width:68px;height:68px;color:#fff}
 .skill-card .upper .ico{display:flex;align-items:center;justify-content:center;height:100px}
 .educational-details .edu-item{margin-bottom:22px}
+
+/* ---- hero liquid reveal (see liquid-reveal.js) ----
+   Black & white artwork sits on top; the colour artwork is underneath and is revealed
+   by the fluid. The <img> is the no-WebGL fallback (and the SEO/alt text); the canvas
+   takes over once it is ready. */
+.hero-fx{--ar:1202/929;position:relative;width:54vw;height:calc(100vh - 90px);margin-left:-8vw;bottom:-4px}
+.right-region .hero-fx img,.hero-fx canvas{position:absolute;inset:0;width:100%;height:100%;left:0;max-width:none;object-fit:contain;object-position:bottom;filter:none}
+.hero-fx canvas{display:block;visibility:hidden;touch-action:pan-y}
+.hero-fx.ready canvas{visibility:visible}
+.hero-fx.ready img{visibility:hidden}
+@media (max-width:1024px){.hero-fx{width:100%;height:auto;aspect-ratio:var(--ar);margin-left:0}}
+
+/* heading-structure fixes: look unchanged */
+.intro-heading{font-weight:700}
+.detail-box .sv{color:#fff;font-size:30px;margin-top:15px;font-weight:700}
+.detail-box.sm .sv{font-size:22px;text-align:center}
+.sec-h{font-size:2em;font-weight:700}
+.certificate-section h2.sec-h{font-size:2em}
+@media (max-width:900px){.detail-box .sv{font-size:22px}.certificate-section h2.sec-h{font-size:8vw}}
+.page-section h2.name,.educational-details h2.sec-h{font-weight:700}
