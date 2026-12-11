@@ -1,0 +1,31 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#000;color:#f2f2f2;font:16px/1.75 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:#FF7E21}
+.w{max-width:900px;margin:0 auto;padding:0 20px}
+header.s{border-bottom:1px solid #2a2a2a}
+header.s .w{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 18px;padding-top:14px;padding-bottom:14px}
+.b{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:Orbitron,system-ui,sans-serif;font-weight:700;letter-spacing:.06em}
+.b img{height:34px;width:auto}
+nav.s a{color:#bdbdbd;text-decoration:none;margin-left:16px;font-size:14px}
+nav.s a:hover,nav.s a[aria-current=page]{color:#FF7E21}
+main{padding:36px 0 56px}
+.cr{font-size:14px;color:#8e8e8e;margin-bottom:16px}.cr a{color:#8e8e8e}
+h1,h2,h3{font-family:Orbitron,system-ui,sans-serif;line-height:1.3;color:#fff}
+h1{font-size:clamp(26px,4.6vw,40px);margin-bottom:14px}
+h2{font-size:21px;margin:32px 0 10px}
+h3{font-size:16px;margin:0 0 6px}
+p,ul,ol{margin-bottom:14px;color:#d6d6d6}
+ul,ol{padding-left:22px}li{margin-bottom:6px}
+.lead{font-size:18px;color:#f2f2f2}
+.tag{font-family:Orbitron,sans-serif;font-size:12px;letter-spacing:.14em;color:#FF7E21;margin-bottom:10px}
+.shot{width:100%;border-radius:16px;border:1px solid #333;margin:6px 0 18px;aspect-ratio:16/9;object-fit:cover;background:#111}
+.cta{display:inline-block;background:#FF7E21;color:#000;text-decoration:none;font-weight:700;padding:11px 22px;border-radius:8px;margin:6px 10px 6px 0}
+.cta.o{background:transparent;color:#fff;border:1px solid #555}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:16px 0}
+.c{background:#111;border:1px solid #2a2a2a;border-radius:14px;padding:16px 18px}
+.c p{margin-bottom:8px;font-size:15px}
+.c img{width:100%;border-radius:10px;margin-bottom:10px;aspect-ratio:16/9;object-fit:cover}
+.c a.t{text-decoration:none;color:#fff}
+footer.s{border-top:1px solid #2a2a2a;padding:26px 0 44px;color:#8e8e8e;font-size:14px;text-align:center}
+footer.s a{color:#bdbdbd;margin:0 9px;text-decoration:none;display:inline-block}footer.s a:hover{color:#FF7E21}

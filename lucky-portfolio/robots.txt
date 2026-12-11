@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://luckyseodeveloper.vercel.app/sitemap.xml
