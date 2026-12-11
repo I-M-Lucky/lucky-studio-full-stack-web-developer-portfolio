@@ -76,7 +76,7 @@ const iconSvg = (name, fallback) => ICONS[name]
 
 const projects = [
   { title: 'Kitsune Talent', img: 'project-images/kitsune.jpg', tag: 'SEO-BASED WEB APP · CAREERS PLATFORM',
-    url: 'https://kitsune-talent.vercel.app/',
+    url: 'https://kitsune-talents.vercel.app/',
     text: 'A careers and hiring platform where job seekers browse open roles and HR teams publish jobs and hiring stories – with an AI job-description generator, PDF export and a search-ready site.' },
   { title: 'Angel Web Creations', img: 'project-images/angel-web-creations.jpg', tag: 'SEO-BASED WEBSITE · FULL STACK',
     url: 'https://angel-web-creations.vercel.app/',
